@@ -208,6 +208,7 @@
 <text class="month-label" x="664" y="22">Sep</text>
 <text class="month-label" x="728" y="22">Oct</text>
 <text class="month-label" x="808" y="22">Nov</text>
+<text class="month-label" x="872" y="22">Dec</text>
 <text class="day-label" x="32" y="57" text-anchor="end">Mon</text>
 <text class="day-label" x="32" y="89" text-anchor="end">Wed</text>
 <text class="day-label" x="32" y="121" text-anchor="end">Fri</text>
@@ -681,7 +682,9 @@
 </g>
 <g class="week-52">
   <rect x="872" y="30" width="13" height="13" rx="2" ry="2" fill="#39d353" />
-  <rect x="872" y="46" width="13" height="13" rx="2" ry="2" fill="#161b22" />
+  <rect x="872" y="46" width="13" height="13" rx="2" ry="2" fill="#39d353" />
+  <rect x="872" y="62" width="13" height="13" rx="2" ry="2" fill="#161b22" />
+  <rect x="872" y="78" width="13" height="13" rx="2" ry="2" fill="#161b22" />
 </g>
 <text class="legend-label" x="732" y="168">Less</text>
 <rect x="764" y="158" width="13" height="13" rx="2" ry="2" fill="#161b22" />
@@ -691,5 +694,5 @@
 <rect x="828" y="158" width="13" height="13" rx="2" ry="2" fill="#39d353" />
 <rect x="844" y="158" width="13" height="13" rx="2" ry="2" fill="#69f0a0" />
 <text class="legend-label" x="864" y="168">More</text>
-<text class="stats-text" x="40" y="168">62 contributions in the last year</text>
+<text class="stats-text" x="40" y="168">63 contributions in the last year</text>
 </svg>
